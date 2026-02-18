@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+.main-container {
+  height: 100vh;
+  width: 100vw;
+
+  background-image: url(bg1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sign-in-container {
+  width: 50%;
+  height: 70%;
+
+  background-color: #001233;
+
+  border-radius: 75px 75px 75px 75px;
+  -webkit-border-radius: 75px 75px 75px 75px;
+  -moz-border-radius: 75px 75px 75px 75px;
+
+  box-shadow: 0px 0px 135px 0px rgba(0, 0, 0, 1);
+  -webkit-box-shadow: 0px 0px 135px 0px rgba(0, 0, 0, 1);
+  -moz-box-shadow: 0px 0px 135px 0px rgba(0, 0, 0, 1);
+}
+
+.top {
+  height: 20%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+
+  gap: 8px;
+
+  color: white;
+}
+
+.greeting {
+  font-size: 30px;
+  font-weight: 600;
+
+  text-shadow: 1px 1px 26px rgba(4, 102, 200, 1);
+}
+
+.call-to-action {
+  font-size: 30px;
+  font-weight: 400;
+
+  text-shadow: 1px 1px 26px rgba(4, 102, 200, 1);
+}
+
+.bottom {
+  height: 20%;
+
+  display: flex;
+  align-items: start;
+  justify-content: center;
+
+  color: white;
+}
+
+.link-to {
+  font-size: 18px;
+
+  text-shadow: 1px 1px 26px rgba(4, 102, 200, 1);
+}
+
+.link-sub {
+  color: #0466c8;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link-sub:hover {
+  color: black;
+}
+
+.middle {
+  height: 60%;
+  width: 100%;
+}
+
+.form-wrapper {
+  height: 100%;
+  width: 100%;
+  padding: 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 36px;
+}
+
+.sign-in-input-group {
+  width: 100%;
+
+  gap: 8px;
+
+  padding-left: 90px;
+  padding-right: 90px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+label {
+  width: 15%;
+  font-size: 16px;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.sign-in-input {
+  width: 85%;
+  border: none;
+
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.submit-btn-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.submit-btn {
+  background-color: #33415c;
+
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 30px;
+  border: none;
+
+  cursor: pointer;
+
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.submit-btn:hover {
+  background-color: grey;
+}
+
+@media (max-width: 1024px) {
+  .sign-in-container {
+    width: 100%;
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .sign-in-container {
+    width: 70%;
+    opacity: 0.7;
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 480px) {
+}
